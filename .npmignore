@@ -1,0 +1,12 @@
+# Exclude user/sample quiz content from publish
+public/quizzes/**
+
+# Ignore common noise
+node_modules
+npm-debug.log*
+.yarn*
+.pnpm*
+.vscode
+.DS_Store
+.git
+.github
